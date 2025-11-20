@@ -3,6 +3,7 @@ import 'package:mockito/mockito.dart';
 import 'package:demo/app/app.locator.dart';
 import 'package:stacked_services/stacked_services.dart';
 import 'package:demo/services/posts_service.dart';
+import 'package:demo/services/todolist_service.dart';
 // @stacked-import
 
 import 'test_helpers.mocks.dart';
@@ -14,6 +15,7 @@ import 'test_helpers.mocks.dart';
     MockSpec<BottomSheetService>(onMissingStub: OnMissingStub.returnDefault),
     MockSpec<DialogService>(onMissingStub: OnMissingStub.returnDefault),
     MockSpec<PostsService>(onMissingStub: OnMissingStub.returnDefault),
+    MockSpec<TodolistService>(onMissingStub: OnMissingStub.returnDefault),
 // @stacked-mock-spec
   ],
 )
@@ -22,6 +24,7 @@ void registerServices() {
   getAndRegisterBottomSheetService();
   getAndRegisterDialogService();
   getAndRegisterPostsService();
+  getAndRegisterTodolistService();
 // @stacked-mock-register
 }
 
@@ -83,6 +86,13 @@ MockPostsService getAndRegisterPostsService() {
   _removeRegistrationIfExists<PostsService>();
   final service = MockPostsService();
   locator.registerSingleton<PostsService>(service);
+  return service;
+}
+
+MockTodolistService getAndRegisterTodolistService() {
+  _removeRegistrationIfExists<TodolistService>();
+  final service = MockTodolistService();
+  locator.registerSingleton<TodolistService>(service);
   return service;
 }
 // @stacked-mock-create

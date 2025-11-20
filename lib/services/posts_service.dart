@@ -12,7 +12,6 @@ class PostsService with ListenableServiceMixin {
     Post(title: 'Post 3', content: 'Content 3', author: 'Author 3'),
   ];
 
-
   Future<List<Post>> getPosts() async {
     await Future.delayed(const Duration(seconds: 2));
     return posts;

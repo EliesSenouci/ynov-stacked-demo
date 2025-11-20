@@ -12,6 +12,8 @@ dependencies:
   stacked: ^3.4.0
   stacked_services: ^1.1.0
   video_player: ^2.10.1
+  firebase_core: ^4.2.1
+  cloud_firestore: ^6.1.0
 
 
 dev_dependencies:

@@ -11,12 +11,12 @@ class HomeView extends StackedView<HomeViewModel> {
   @override
   Widget builder(BuildContext context, HomeViewModel viewModel, Widget? child) {
     return const Scaffold(
-      body: SafeArea(child: Column(
-        children: [
-          Text('Home'),
-        ],
-      ))
-    );
+        body: SafeArea(
+            child: Column(
+      children: [
+        Text('Home'),
+      ],
+    )));
   }
 
   @override

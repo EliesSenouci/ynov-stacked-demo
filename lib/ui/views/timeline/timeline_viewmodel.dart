@@ -12,6 +12,7 @@ class TimelineViewModel extends ReactiveViewModel {
   List<Post> get posts => postsService.posts;
 
   void addPost() {
-    postsService.addPost(Post(title: 'Post 4', content: 'Content 4', author: 'Author 4'));
+    postsService.addPost(
+        Post(title: 'Post 4', content: 'Content 4', author: 'Author 4'));
   }
 }

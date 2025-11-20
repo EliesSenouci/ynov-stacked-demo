@@ -6,6 +6,8 @@ import 'package:stacked/stacked_annotations.dart';
 import 'package:stacked_services/stacked_services.dart';
 import 'package:demo/ui/views/timeline/timeline_view.dart';
 import 'package:demo/services/posts_service.dart';
+import 'package:demo/ui/views/todolist/todolist_view.dart';
+import 'package:demo/services/todolist_service.dart';
 // @stacked-import
 
 @StackedApp(
@@ -13,6 +15,7 @@ import 'package:demo/services/posts_service.dart';
     MaterialRoute(page: HomeView),
     MaterialRoute(page: StartupView),
     MaterialRoute(page: TimelineView),
+    MaterialRoute(page: TodolistView),
 // @stacked-route
   ],
   dependencies: [
@@ -20,6 +23,7 @@ import 'package:demo/services/posts_service.dart';
     LazySingleton(classType: DialogService),
     LazySingleton(classType: NavigationService),
     LazySingleton(classType: PostsService),
+    LazySingleton(classType: TodolistService),
 // @stacked-service
   ],
   bottomsheets: [

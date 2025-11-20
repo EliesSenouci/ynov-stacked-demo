@@ -6,7 +6,9 @@
 import 'dart:async' as _i5;
 import 'dart:ui' as _i6;
 
+import 'package:demo/models/post.dart' as _i8;
 import 'package:demo/services/posts_service.dart' as _i7;
+import 'package:demo/services/todolist_service.dart' as _i9;
 import 'package:flutter/material.dart' as _i4;
 import 'package:mockito/mockito.dart' as _i1;
 import 'package:mockito/src/dummies.dart' as _i3;
@@ -687,4 +689,90 @@ class MockDialogService extends _i1.Mock implements _i2.DialogService {
 /// A class which mocks [PostsService].
 ///
 /// See the documentation for Mockito's code generation for more information.
-class MockPostsService extends _i1.Mock implements _i7.PostsService {}
+class MockPostsService extends _i1.Mock implements _i7.PostsService {
+  @override
+  List<_i8.Post> get posts => (super.noSuchMethod(
+        Invocation.getter(#posts),
+        returnValue: <_i8.Post>[],
+        returnValueForMissingStub: <_i8.Post>[],
+      ) as List<_i8.Post>);
+
+  @override
+  set posts(List<_i8.Post>? _posts) => super.noSuchMethod(
+        Invocation.setter(
+          #posts,
+          _posts,
+        ),
+        returnValueForMissingStub: null,
+      );
+
+  @override
+  int get listenersCount => (super.noSuchMethod(
+        Invocation.getter(#listenersCount),
+        returnValue: 0,
+        returnValueForMissingStub: 0,
+      ) as int);
+
+  @override
+  _i5.Future<List<_i8.Post>> getPosts() => (super.noSuchMethod(
+        Invocation.method(
+          #getPosts,
+          [],
+        ),
+        returnValue: _i5.Future<List<_i8.Post>>.value(<_i8.Post>[]),
+        returnValueForMissingStub:
+            _i5.Future<List<_i8.Post>>.value(<_i8.Post>[]),
+      ) as _i5.Future<List<_i8.Post>>);
+
+  @override
+  _i5.Future<void> addPost(_i8.Post? post) => (super.noSuchMethod(
+        Invocation.method(
+          #addPost,
+          [post],
+        ),
+        returnValue: _i5.Future<void>.value(),
+        returnValueForMissingStub: _i5.Future<void>.value(),
+      ) as _i5.Future<void>);
+
+  @override
+  void listenToReactiveValues(List<dynamic>? reactiveValues) =>
+      super.noSuchMethod(
+        Invocation.method(
+          #listenToReactiveValues,
+          [reactiveValues],
+        ),
+        returnValueForMissingStub: null,
+      );
+
+  @override
+  void addListener(void Function()? listener) => super.noSuchMethod(
+        Invocation.method(
+          #addListener,
+          [listener],
+        ),
+        returnValueForMissingStub: null,
+      );
+
+  @override
+  void removeListener(void Function()? listener) => super.noSuchMethod(
+        Invocation.method(
+          #removeListener,
+          [listener],
+        ),
+        returnValueForMissingStub: null,
+      );
+
+  @override
+  void notifyListeners() => super.noSuchMethod(
+        Invocation.method(
+          #notifyListeners,
+          [],
+        ),
+        returnValueForMissingStub: null,
+      );
+}
+
+/// A class which mocks [TodolistService].
+///
+/// See the documentation for Mockito's code generation for more information.
+class MockTodolistService extends _i1.Mock implements _i9.TodolistService {}

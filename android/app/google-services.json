@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "528789068816",
+    "project_id": "ynov-todolist",
+    "storage_bucket": "ynov-todolist.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:528789068816:android:8e554dfbdd5fff39a0fe95",
+        "android_client_info": {
+          "package_name": "com.example.demo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDyYYRqTJKn09u44HQMJk8ObtVipIkfT7g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
