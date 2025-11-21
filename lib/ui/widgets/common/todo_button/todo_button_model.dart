@@ -1,5 +1,3 @@
 import 'package:stacked/stacked.dart';
 
-class TodoButtonModel extends BaseViewModel {
-  
-}
+class TodoButtonModel extends BaseViewModel {}

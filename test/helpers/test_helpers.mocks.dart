@@ -7,6 +7,8 @@ import 'dart:async' as _i5;
 import 'dart:ui' as _i6;
 
 import 'package:demo/models/post.dart' as _i8;
+import 'package:demo/models/todo.dart' as _i10;
+import 'package:demo/services/authentication_service.dart' as _i11;
 import 'package:demo/services/posts_service.dart' as _i7;
 import 'package:demo/services/todolist_service.dart' as _i9;
 import 'package:flutter/material.dart' as _i4;
@@ -775,4 +777,47 @@ class MockPostsService extends _i1.Mock implements _i7.PostsService {
 /// A class which mocks [TodolistService].
 ///
 /// See the documentation for Mockito's code generation for more information.
-class MockTodolistService extends _i1.Mock implements _i9.TodolistService {}
+class MockTodolistService extends _i1.Mock implements _i9.TodolistService {
+  @override
+  List<_i10.Todo> get todos => (super.noSuchMethod(
+        Invocation.getter(#todos),
+        returnValue: <_i10.Todo>[],
+        returnValueForMissingStub: <_i10.Todo>[],
+      ) as List<_i10.Todo>);
+
+  @override
+  set todos(List<_i10.Todo>? _todos) => super.noSuchMethod(
+        Invocation.setter(
+          #todos,
+          _todos,
+        ),
+        returnValueForMissingStub: null,
+      );
+
+  @override
+  _i5.Future<List<_i10.Todo>> fetchTodos() => (super.noSuchMethod(
+        Invocation.method(
+          #fetchTodos,
+          [],
+        ),
+        returnValue: _i5.Future<List<_i10.Todo>>.value(<_i10.Todo>[]),
+        returnValueForMissingStub:
+            _i5.Future<List<_i10.Todo>>.value(<_i10.Todo>[]),
+      ) as _i5.Future<List<_i10.Todo>>);
+
+  @override
+  _i5.Future<void> addTodo(_i10.Todo? todo) => (super.noSuchMethod(
+        Invocation.method(
+          #addTodo,
+          [todo],
+        ),
+        returnValue: _i5.Future<void>.value(),
+        returnValueForMissingStub: _i5.Future<void>.value(),
+      ) as _i5.Future<void>);
+}
+
+/// A class which mocks [AuthenticationService].
+///
+/// See the documentation for Mockito's code generation for more information.
+class MockAuthenticationService extends _i1.Mock
+    implements _i11.AuthenticationService {}

@@ -8,6 +8,8 @@ import 'package:demo/ui/views/timeline/timeline_view.dart';
 import 'package:demo/services/posts_service.dart';
 import 'package:demo/ui/views/todolist/todolist_view.dart';
 import 'package:demo/services/todolist_service.dart';
+import 'package:demo/ui/views/login/login_view.dart';
+import 'package:demo/services/authentication_service.dart';
 // @stacked-import
 
 @StackedApp(
@@ -16,6 +18,7 @@ import 'package:demo/services/todolist_service.dart';
     MaterialRoute(page: StartupView),
     MaterialRoute(page: TimelineView),
     MaterialRoute(page: TodolistView),
+    MaterialRoute(page: LoginView),
 // @stacked-route
   ],
   dependencies: [
@@ -24,6 +27,7 @@ import 'package:demo/services/todolist_service.dart';
     LazySingleton(classType: NavigationService),
     LazySingleton(classType: PostsService),
     LazySingleton(classType: TodolistService),
+    LazySingleton(classType: AuthenticationService),
 // @stacked-service
   ],
   bottomsheets: [
